@@ -409,6 +409,37 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
   header.mast .col { display: flex; justify-content: space-between; align-items: baseline; padding-top: 14px; padding-bottom: 12px; font-size: 14px; color: var(--ink-2); }
   header.mast a { color: var(--ink-2); text-decoration: none; margin-left: 18px; }
   header.mast a:hover { color: var(--demand); }
+  header.mast .short-title { display: none; }
+  @media (max-width: 640px) {
+    header.mast .col {
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0 12px;
+      padding-block: 4px;
+    }
+    header.mast .full-title { display: none; }
+    header.mast .short-title {
+      display: block;
+      font: 700 18px/1.2 var(--serif);
+      color: var(--ink);
+      padding-block: 6px;
+    }
+    header.mast nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0 clamp(10px, 4vw, 22px);
+    }
+    header.mast a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      min-width: 44px;
+      margin: 0;
+    }
+  }
   h1 { font: 700 46px/1.1 var(--serif); letter-spacing: -0.01em; margin: 64px 0 14px; text-wrap: balance; }
   h2 { font: 700 30px/1.2 var(--serif); margin: 84px 0 10px; text-wrap: balance; }
   h2 .n { color: var(--demand); font-variant-numeric: tabular-nums; margin-right: 10px; }
@@ -489,7 +520,7 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
 </style>
 </head>
 <body>
-<header class="mast"><div class="col"><span>The Jacobian Energy Deficit</span><nav><a href="paper.pdf">Paper</a><a href="https://github.com/konpatp/je-deficit">Code</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></nav></div></header>
+<header class="mast"><div class="col"><span class="full-title">The Jacobian Energy Deficit</span><span class="short-title">JE Deficit</span><nav aria-label="Project links"><a href="paper.pdf">Paper</a><a href="https://github.com/konpatp/je-deficit">Code</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></nav></div></header>
 
 <main>
 <div class="col">
