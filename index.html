@@ -530,7 +530,7 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
   <p class="affil"><span><sup>*</sup>Equal contribution</span> <span><sup>&#9825;</sup>Almost equal contribution</span></p>
   <p class="links" style="margin-top:18px"><a href="paper.pdf">Paper</a><a href="https://github.com/konpatp/je-deficit">Code</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></p>
 
-  <p class="lede">Turning noise into images demands a lot of <span class="demand">stretch</span> in some places, and neural networks are slow to supply it. We call the shortfall the <b>Jacobian energy deficit</b>.</p>
+  <p class="lede">Turning noise into images can <span class="demand">demand more stretch</span> than a neural network <span class="supply">supplies</span>. We call this gap the <b>Jacobian energy deficit</b>.</p>
   <p>By the end of this page you will know three things.</p>
   <ul class="promise" data-artifact-target="promise">
     <li><a href="#step-noise"><b>Why some noises give broken images</b>, and how to pick better ones.</a></li>
@@ -553,7 +553,7 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
     <figcaption>Each line carries one noise from the Gaussian on the left to an image on the right. The dashed outline is the data, two separate modes. The two dark lines start as neighbors. To reach different modes, the map must pull them far apart. The shaded shape shows where the noises actually land.</figcaption>
   </figure>
   <p class="repro">Rebuild this figure from the <a href="https://github.com/konpatp/je-deficit#reproduce-the-main-results">released code</a>: <code>python make_figures.py lipschitz-paradox</code></p>
-  <p>Neural networks prefer smooth maps. They learn slow changes first and sharp ones late. So the network <span class="supply">supplies less JE</span> than the task demands, and some noises land between the modes. We think this helps explain why generated images sometimes blend features that rarely appear together. We call the gap between the JE the task demands and the JE the network supplies the <b>Jacobian energy deficit</b>.</p>
+  <p>Neural networks tend to learn smooth maps first. Because of this smoothness bias, a network may <span class="supply">supply less JE</span> than the task demands. Some noises then land between the modes. We think this helps explain why generated images sometimes blend features that rarely appear together. We call the gap between the JE the task demands and the JE the network supplies the <b>Jacobian energy deficit</b>.</p>
 </section>
 
 <!-- 2. what JE measures -->
