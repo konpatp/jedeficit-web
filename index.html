@@ -509,10 +509,6 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
   .cite pre { margin: 0; padding: 14px 16px; background: var(--tint); border-radius: 6px; font-size: 13px; line-height: 1.5; overflow-x: auto; }
   .cite button { position: absolute; top: 8px; right: 8px; font: 500 13px var(--sans); padding: 4px 10px; border: 1px solid var(--rule); background: #fff; border-radius: 5px; cursor: pointer; }
   @media (max-width: 640px) { .closing-grid { grid-template-columns: 1fr; } }
-  .repro { font-size: 14px; color: var(--ink-2); margin: 6px 0 0; }
-  .repro code { font: 13px ui-monospace, "SF Mono", Menlo, monospace; background: var(--tint); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
-  .repro a { color: var(--demand); }
-  .flow > p.repro { grid-column: 2; }
   footer { margin: 40px 0 60px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: 14px; }
   @media (max-width: 640px) { h1 { font-size: 34px; } .pairs, .pairhead { grid-template-columns: 1fr; } .pairhead .dup { display: none; } .strip { grid-template-columns: 1fr; } }
   @media (max-width: 640px) { #flows text, #circle text { font-size: 24px; } }
@@ -552,7 +548,6 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
     </div>
     <figcaption>Each line carries one noise from the Gaussian on the left to an image on the right. The dashed outline is the data, two separate modes. The two dark lines start as neighbors. To reach different modes, the map must pull them far apart. The shaded shape shows where the noises actually land.</figcaption>
   </figure>
-  <p class="repro">Rebuild this figure from the <a href="https://github.com/konpatp/je-deficit#reproduce-the-main-results">released code</a>: <code>python make_figures.py lipschitz-paradox</code></p>
   <p>Neural networks tend to learn smooth maps first. Because of this smoothness bias, a network may <span class="supply">supply less JE</span> than the task demands. Some noises then land between the modes. We think this helps explain why generated images sometimes blend features that rarely appear together. We call the gap between the JE the task demands and the JE the network supplies the <b>Jacobian energy deficit</b>.</p>
 </section>
 
@@ -570,7 +565,6 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
     <div class="big-readout" id="circle-readout"></div>
     <figcaption>Double the width and halve the height. The area stays the same, but a small horizontal step now takes you twice as far. JE rises from 1 to 2.125, the average of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^2</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(\tfrac{1}{2})^2</annotation></semantics></math>.</figcaption>
   </figure>
-  <p class="repro">Rebuild this figure from the <a href="https://github.com/konpatp/je-deficit#reproduce-the-main-results">released code</a>: <code>python make_figures.py stretch-volume</code></p>
 </section>
 
 <!-- 3. pick a better noise -->
@@ -587,7 +581,6 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
     <div class="pairs" id="pairs"></div>
     <figcaption>The six starting points from Figure 3. Each pair shows the search for lower JE on the left and higher JE on the right. The numbers show the current JE. We used iMF-XL/2 with one sampling step and guidance scale 8.</figcaption>
   </figure>
-  <p class="repro">Rebuild this figure from the <a href="https://github.com/konpatp/je-deficit#generate-the-images-in-figure-3">released code</a>. To rerun the searches themselves on a GPU, use <code>python noise_search.py</code>. To redraw the figure, use <code>python make_figures.py headline</code>.</p>
   <p class="take">In these six examples, lowering JE restores recognizable details. Raising it makes parts of the image merge or melt.</p>
 </section>
 
@@ -600,7 +593,6 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
     <div id="fam-plot" class="plot" style="height:400px"></div>
     <figcaption id="fam-cap"></figcaption>
   </figure>
-  <p class="repro">Rebuild this figure from the <a href="https://github.com/konpatp/je-deficit#reproduce-the-main-results">released code</a>: <code>python make_figures.py noise-selection-families</code></p>
   <p class="take">In all eight settings, group 1 produces images closest to the training set on average. Precision generally falls as JE rises. FID can be lowest in the middle groups.</p>
 </section>
 
@@ -613,7 +605,6 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
     <div id="model-plot" class="plot"></div>
     <figcaption id="model-cap"></figcaption>
   </figure>
-  <p class="repro">Rebuild this figure from the <a href="https://github.com/konpatp/je-deficit#reproduce-the-main-results">released code</a>: <code>python make_figures.py size-guidance</code></p>
   <p class="take">Across these comparisons, stronger generators generally supply more JE and produce images closer to the training set.</p>
 </section>
 
@@ -634,7 +625,6 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
     <div class="strip"><span class="lab">With</span><div class="row" id="row-w8"></div></div>
     <figcaption>SiT-B/2, class "leopard", 20 Euler steps, a path between two low-JE noises at 17 equally spaced positions.</figcaption>
   </figure>
-  <p class="repro">Rebuild this figure from the <a href="https://github.com/konpatp/je-deficit#reproduce-the-main-results">released code</a>: <code>python make_figures.py cfg-lowje-interpolation</code></p>
 </section>
 
 <!-- 7. path stretch -->
@@ -660,7 +650,6 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
     <div id="latent-plot" class="plot"></div>
     <figcaption>Each dot shows one autoencoder and its published FID for the selected SiT model. The curve fits all 20 points on log–log scales. The rank correlation tests predictions made by leaving out each autoencoder in turn and fitting the other 19.</figcaption>
   </figure>
-  <p class="repro">Rebuild these figures from the <a href="https://github.com/konpatp/je-deficit#reproduce-the-main-results">released code</a>: <code>python make_figures.py path-stretch-geometry</code> <code>python make_figures.py path-stretch-fid</code></p>
   <p class="take">You can rank latent spaces by how hard they are to generate, before training a generator.</p>
 </section>
 
