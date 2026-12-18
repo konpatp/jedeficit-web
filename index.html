@@ -588,7 +588,7 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
 </style>
 </head>
 <body>
-<header class="mast"><div class="col"><span class="full-title">The Jacobian Energy Deficit</span><span class="short-title">JE Deficit</span><nav aria-label="Project links"><a href="paper.pdf">Paper</a><a href="https://github.com/konpatp/je-deficit">Code</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></nav></div></header>
+<header class="mast"><div class="col"><span class="full-title">The Jacobian Energy Deficit</span><span class="short-title">JE Deficit</span><nav aria-label="Project links"><a href="https://arxiv.org/abs/2612.27729">Paper</a><a href="https://github.com/konpatp/je-deficit">Code</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></nav></div></header>
 
 <main>
 <div class="col">
@@ -596,7 +596,7 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
   <p class="authors"><span>Konpat Preechakul<sup>1*</sup></span> <span>Jorge Diaz Chao<sup>1*</sup></span> <span>Donghoon Ahn<sup>1&#9825;</sup></span><br><span>Runqian Wang<sup>1</sup></span> <span>Almut Sophia Koepke<sup>1,2,3</sup></span> <span>Nicolas Dufour<sup>1,4</sup></span> <span>Alexei A. Efros<sup>1</sup></span></p>
   <p class="affil"><span><sup>1</sup>UC Berkeley</span> <span><sup>2</sup>Technical University of Munich, MCML</span> <span><sup>3</sup>University of Tübingen, Tübingen AI Center</span> <span><sup>4</sup>Kyutai</span></p>
   <p class="affil"><span><sup>*</sup>Equal contribution</span> <span><sup>&#9825;</sup>Core contributor</span></p>
-  <p class="links" style="margin-top:18px"><a href="paper.pdf">Paper</a><a href="https://github.com/konpatp/je-deficit">Code</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></p>
+  <p class="links" style="margin-top:18px"><a href="https://arxiv.org/abs/2612.27729">Paper</a><a href="https://github.com/konpatp/je-deficit">Code</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></p>
 
   <p class="lede">Turning noise into images is not easy. It needs some “nearby” noises to become very different images, which means that generation demands a high-stretch mapping function that the neural nets need to learn. However, neural nets have a bias for being smooth, which means they are reluctant to supply that amount of stretch. We call this gap <span class="demand"></span><span class="supply"></span>the <b>Jacobian energy deficit</b>.</p>
   <p class="lede">We show that narrowing this gap can improve image quality by picking a simpler noise, making the generator more stretchy, or simplifying the data distribution. We can use this knowledge to tell the generation FID before we train a generative model on it!</p>
@@ -787,11 +787,11 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
 
 <section class="col closing" id="paper" data-artifact-target="closing">
   <div class="closing-grid">
-    <a class="pages" href="paper.pdf" aria-label="Open the paper (PDF)"><img data-src="media/paper/p3.webp" alt=""><img data-src="media/paper/p2.webp" alt=""><img data-src="media/paper/p1.webp" alt="First page of the paper"></a>
+    <a class="pages" href="https://arxiv.org/abs/2612.27729" aria-label="Open the paper on arXiv"><img data-src="media/paper/p3.webp" alt=""><img data-src="media/paper/p2.webp" alt=""><img data-src="media/paper/p1.webp" alt="First page of the paper"></a>
     <div>
       <h2 style="margin-top:0">Paper, code and weights</h2>
       <p>The code reproduces every figure from saved measurements and includes a JE estimator you can run on your own generator.</p>
-      <p class="links" style="margin:18px 0 0"><a href="paper.pdf">Paper (PDF)</a><a href="https://github.com/konpatp/je-deficit">Code and data</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></p>
+      <p class="links" style="margin:18px 0 0"><a href="https://arxiv.org/abs/2612.27729">arXiv</a><a href="https://arxiv.org/pdf/2612.27729">PDF</a><a href="https://github.com/konpatp/je-deficit">Code and data</a><a href="https://huggingface.co/konpat/je-deficit">Weights</a></p>
     </div>
   </div>
   <h3 class="cite-h">Cite</h3>
@@ -799,7 +799,10 @@ html.lab-exporting .lab-deck-bar, html.lab-exporting .lab-deck-progress, html.la
   title  = {The Jacobian Energy Deficit in Generative Modeling},
   author = {Preechakul, Konpat and Diaz Chao, Jorge and Ahn, Donghoon and Wang, Runqian
             and Koepke, Almut Sophia and Dufour, Nicolas and Efros, Alexei A.},
-  year   = {2026}
+  year   = {2026},
+  eprint = {2612.27729},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }</pre></div>
 </section>
 <footer class="col"></footer>
